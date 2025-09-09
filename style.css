@@ -1,0 +1,36 @@
+img {
+  width: 100%;
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .wow {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 10px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .blomst3 {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    object-fit: cover;
+  }
+
+  .blomst1 {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .blomst4 {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .blomst2 {
+    grid-column: 2 / span 2;
+    grid-row: 2;
+  }
+}
